@@ -1,0 +1,9 @@
+Head of the barista (no neck, no body): asymmetric slightly flattened white B6 meme head, high messy black bun with a yellow pencil stuck through it, small hoop earrings. Keep hair and head shape identical across variants; pass the first approved head as reference for the rest.
+Variants, one image each, front view unless stated:
+1 service-smile: bright customer-service smile, brows up.
+2 focused-writing: eyes looking down, tongue slightly out in concentration.
+3 shouting: mouth wide open calling a name, eyes squeezed, brows high.
+4 proud: satisfied closed-eye smile.
+5 three-quarter view facing left, service smile.
+Style: a deliberately imperfect painted meme cartoon for layered 2D animation. Asymmetric slightly flattened white head, heavy short eyelids and uneven brows, off-center expressive mouth, sparse slightly crooked body. Loose pressure-varying dark brown ink (#2B1D19) with selective broken and repassed contours, broad matte gouache paint, pale violet soft underside shadows, warm diffuse morning light. Scrappy, funny, readable at small size. No polished vector outline, no perfect circular head, no glossy 3D rendering, no ornate illustration, no random scratch overlay.
+Isolated on a plain flat pure white #FFFFFF background, centered, full asset visible, no cast shadow, no text.

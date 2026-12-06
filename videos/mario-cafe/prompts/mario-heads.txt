@@ -1,0 +1,12 @@
+Head of Mario (no neck, no body): asymmetric slightly flattened white B6 meme head, messy just-woke-up black hair with one tuft sticking up, purple bags under the eyes. Keep hair and head shape identical across all variants; pass the first approved head as reference for the rest.
+Variants, one image each, front view unless stated:
+1 sleepy: half-closed heavy lids, low pupils, flat tired mouth.
+2 hopeful: brows raised slightly, small hopeful smile.
+3 confident: proud slow articulation, mouth open shaping "o", one brow up.
+4 shocked: eyes wide with tiny pupils, mouth open in disbelief.
+5 resigned-to-camera: dead flat stare at the viewer, heavy lids, mouth a tired straight line, a single sweat drop.
+6 sly: smug knowing half-smile, eyes narrowed, looking at the viewer.
+7 three-quarter view facing right, sleepy expression.
+8 side profile facing right, neutral (no nose rendered beyond the head contour).
+Style: a deliberately imperfect painted meme cartoon for layered 2D animation. Asymmetric slightly flattened white head, heavy short eyelids and uneven brows, off-center expressive mouth, sparse slightly crooked body. Loose pressure-varying dark brown ink (#2B1D19) with selective broken and repassed contours, broad matte gouache paint, pale violet soft underside shadows, warm diffuse morning light. Scrappy, funny, readable at small size. No polished vector outline, no perfect circular head, no glossy 3D rendering, no ornate illustration, no random scratch overlay.
+Isolated on a plain flat pure white #FFFFFF background, centered, full asset visible, no cast shadow, no text.
