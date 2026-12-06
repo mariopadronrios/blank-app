@@ -1,6 +1,17 @@
 # "Mario" — B6 · Animación meme (9:16)
 
-Estado: **plan escrito, esperando claves de Gemini y ElevenLabs** (no se ha generado ninguna imagen ni voz).
+Estado: **ARCHIVADO (pausado por el usuario, 2026-12-06)**. No se ha generado ninguna imagen ni voz; no hay gasto.
+
+## Punto de control para retomar
+
+| Pieza | Estado |
+|---|---|
+| Skill `directing-stickman-videos` | Instalada solo en el contenedor de esa sesión (temporal). En una sesión nueva reinstalar con los comandos de `kaomei/stickman-video-director` (`npx skills add ... --skill directing-stickman-videos -g -a claude-code -y`), luego `npm ci` en la skill y un venv con `assets/b6/hong-kong-v90/requirements.txt` (`B6_PYTHON=<venv>/bin/python`). |
+| Entorno cloud "blank-app" | Creado; permite `generativelanguage.googleapis.com` y `api.elevenlabs.io`. |
+| Clave Gemini | Guardada (cabecera `Authorization`), funciona con el endpoint compatible OpenAI (`tools/gemini_image.py`). **Bloqueo:** el proyecto de Google está en Free Tier → cuota 0 para modelos de imagen (429). Hay que activar facturación en AI Studio. |
+| Clave ElevenLabs | Guardada con cabecera `xi-api-key`, llega bien. **Bloqueo:** a la clave le faltan permisos `voices_read` y `user_read`. Alternativa: el usuario elige 2 voces en Voice Library (Mario ~30 años cansado/seco; barista joven y enérgica), las añade a "My voices" y pasa los Voice ID. |
+| Primer paso al retomar | Generar 4 imágenes de prueba (Mario y barista de frente) con `tools/gemini_image.py` y `prompts/look-mario-full.txt` + referencia `assets/b6/reference/approved-character-v21b.png`; el usuario ya autorizó ese gasto. |
+| Motor del proyecto | `engine/` y `reference/` no están en Git: regenerar con `init` (ver final de este archivo). |
 
 ## Decisiones confirmadas por el usuario
 
